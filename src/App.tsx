@@ -104,7 +104,7 @@ export default function App() {
       <div className="absolute inset-0 bg-gradient-to-b from-[#160c06]/60 via-[#160c06]/35 to-[#160c06]/70" />
 
       {/* Top Navigation Bar */}
-      <header className="fixed top-0 inset-x-0 z-30 h-20 px-4 sm:px-8 grid grid-cols-[1fr_auto_1fr] items-center">
+      <header className="fixed top-2 inset-x-0 z-30 h-20 px-4 sm:px-8 grid grid-cols-[1fr_auto_1fr] items-center">
         <div />
 
         {/* Logo: Zoomed Center -> Glides to Top Middle */}
@@ -150,9 +150,7 @@ export default function App() {
         <p className="-translate-y-24 sm:-translate-y-32 font-serif italic text-2xl sm:text-3xl tracking-wider text-[#faf6ef]">
           Welcome to
         </p>
-        <p className="translate-y-22 sm:translate-y-28 text-xs sm:text-sm font-medium tracking-[0.22em] text-[#efe2cf]">
-          Pause • Relax • Indulge
-        </p>
+      
       </div>
 
       {/* Main Hero Content */}
