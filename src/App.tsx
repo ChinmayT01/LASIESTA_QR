@@ -4,15 +4,8 @@ const BG_IMAGE = '/assets/aistudio/d767ad979117e2548900ccdab40ce3ac_b5cb2567.jpg
 const LOGO_IMAGE = '/assets/aistudio/53_0b0cc8be.png';
 
 const MENU = [
-  { name: 'Heirloom Pan con Tomate', category: 'Morning Table', price: '$11' },
-  { name: 'Saffron & Orange Blossom Toast', category: 'Morning Table', price: '$15' },
-  { name: 'Warm Olive Oil & Fig Cake', category: 'Morning Table', price: '$13' },
-  { name: 'Wood-Fired Sea Bass & Fennel', category: 'Wood-Fired Plates', price: '$32' },
-  { name: 'Slow-Braised Lamb Shoulder', category: 'Wood-Fired Plates', price: '$34' },
-  { name: 'Smoked Aubergine Flatbread', category: 'Wood-Fired Plates', price: '$19' },
-  { name: 'Cortado de la Casa', category: 'Cellar & Press', price: '$6' },
-  { name: 'Sicilian Blood Orange Agua Fresca', category: 'Cellar & Press', price: '$8' },
-];
+
+  ]
 
 // Converts white logo background to transparent warm ivory so it blends cleanly everywhere
 function useTransparentLogo(src: string) {
