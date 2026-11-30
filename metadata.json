@@ -1,0 +1,6 @@
+{
+  "name": "La Siesta",
+  "description": "La Siesta — Mediterranean Kitchen & Sunlit Pantry. Slow mornings, wood-fired plates, and online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
