@@ -5,7 +5,7 @@ const LOGO_IMAGE = '/assets/aistudio/53_0b0cc8be.png';
 
 const MENU = [
 
-  ]
+]
 
 // Converts white logo background to transparent warm ivory so it blends cleanly everywhere
 function useTransparentLogo(src: string) {
@@ -120,7 +120,7 @@ export default function App() {
             <img
               src={logoUrl}
               alt="La Siesta"
-              className="h-12 sm:h-14 w-auto object-contain drop-shadow-[0_2px_10px_rgba(18,10,5,0.35)]"
+              className="h-20 sm:h-24 w-auto object-contain drop-shadow-[0_2px_10px_rgba(18,10,5,0.35)]"
             />
           )}
         </div>
